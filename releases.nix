@@ -1,9 +1,9 @@
 {
   server = {
-    version = "8.1.8";
+    version = "8.1.10";
     sources = {
-      x86_64-linux.hash = "sha256-MEPaI4/obNM23I0w7tcnoM4+DTDH+e4BSlBXay8Rxsg=";
-      aarch64-darwin.hash = "sha256-zjReisqQ3HZiD+3v/U6xthFNbUB0dMUt9O/wOKucNKY=";
+      x86_64-linux.hash = "sha256-ylfHi1i7y0B4aUxETKrcYtYqQzEeGFJV6FJJQqxwW2k=";
+      aarch64-darwin.hash = "sha256-QW1Pw1CXjy2NrZr0Iw36R9WeN6dE0yq8M3ChymIPnIE=";
     };
   };
 
