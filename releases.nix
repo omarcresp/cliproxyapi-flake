@@ -1,14 +1,14 @@
 {
   server = {
-    version = "8.1.18";
+    version = "8.1.20";
     sources = {
-      x86_64-linux.hash = "sha256-Z+6YVMnOJ2RqQtmkLSdKRj1RIOSCTs9yiabts/nOfBw=";
-      aarch64-darwin.hash = "sha256-3tu1tp5PhN/DYkqfPa/2Cxhd9+iMNYxClI/oWLDLqvs=";
+      x86_64-linux.hash = "sha256-cosWAdW1hlDWL11kyiQl0ulIPezxgAQVtWSLJW+A2JI=";
+      aarch64-darwin.hash = "sha256-fSRxJ/RKMODxILReDn7CVRT/e2vEcHgW2MgcmJ9yyLM=";
     };
   };
 
   panel = {
-    version = "1.29.5";
-    hash = "sha256-0HLI3iItrk49TQRp2R5DLlFXTuKS5uEo3yPxltOdqUo=";
+    version = "1.29.6";
+    hash = "sha256-0/3WL10zw/14/Q1A0UZhZxeJOB5nvkJLtigPaxzJUh8=";
   };
 }
