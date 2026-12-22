@@ -8,7 +8,7 @@
   };
 
   panel = {
-    version = "1.29.8";
-    hash = "sha256-I6XDWAVcC5t7HoARHZ5BwS3pqqYBfeTQ7LzPtci6ilY=";
+    version = "1.29.9";
+    hash = "sha256-Y5MNr5F30HlncpItUZLbbbdcrae2QVtSmkohwPteZ1o=";
   };
 }
